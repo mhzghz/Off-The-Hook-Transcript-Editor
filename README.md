@@ -1,4 +1,4 @@
-# 2600 – Off The Hook Transcript Editor
+# 2600 – *Off The Hook* Transcript Editor
 ## README — v3.17
 
 A terminal-based editor for WhisperAI-generated HTML transcripts. 
