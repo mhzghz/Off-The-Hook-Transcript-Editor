@@ -1,0 +1,708 @@
+
+--------------------------
+/usr/bin/grep "Rob T." *.htm|/usr/bin/grep -v "<div" | grep -v Firefly
+
+Find Evil Corley SPEAKER IDs
+----------------------------
+/usr/bin/grep "Emmanuel Goldstein" *.htm|/usr/bin/grep -v EVILCORLEY|grep "Emmanuel Goldstein"|grep SPEAKER
+
+Finds No SPEAKER ID
+-------------------
+grep -n "</a>  [a-zA-Z0-9]" 2022-*
+
+Find Lines with Single Words 
+----------------------------
+/usr/bin/grep "^<a href=" *.htm | /usr/bin/grep -v "^<" | /usr/bin/grep -vn "\]:" *.htm|/usr/bin/grep -v "<" | /usr/bin/grep -E '^[^:]+:[0-9]+:[[:space:]]*[^[:space:]]*[[:alnum:]][^[:space:]]*[[:space:]]*$' | sort > fix.txt
+
+Find Split Sentences - Fix with oth-merge.py | 2019-2026 done
+--------------------------------------------------------------
+grep -n "\]: [a-z]" 2025-*
+
+Find Links in YouTube Chat 
+--------------------------
+grep "<div class=\"msg\">" 2026*.htm|grep https
+
+Fix RED CALLER IDs
+------------------
+cat 2020-04-01.htm |sed -e 's/<font color="#FF0000">CALLER__01<\/font>/<font color="#FF00AA">CALLER__01<\/font>/g' > out
+
+grep -in "at 2600\.com" *
+
+grep -n "a manual" *
+
+grep -i "the 11th hope" *.htm
+
+Find Single Words - No longer used
+-----------------------------------
+python ./oth-find.py *.htm |sort > fix-new
+
+
+
+
+FIXES / NOTES
+-------
+www.2600.com/offthehook
+payphones@2600.com
+meetings@2600.com
+oth@2600.com
+2600.com/meetings
+othat2600.com
+feedback at hope.net
+givetowbai = give2wbai.org
+ATT = AT&T
+WhisperAI using . instead of : in times
+turn spoken URLs into HTML compatible URLs | removed trailing punchuation to make linking easier
+any phone co. error message ending in "P" should be "T" for tandem
+OK is a state, O.K. is short for okay
+Manuel
+pin = PIN 
+Off Talk = Off The Hook
+
+
+
+FAMOUS SPEAKER IDs
+------------------
+UNK_OTH_xx Unknown OTH Host (Placeholder)
+HOPE_ANNNC Unknown HOPE Announcer/Presenter (Placeholder)
+EVILCORLEY Evil
+ROBVINCENT Rob T. Firefly
+KYLEDROSDK Kyle
+GILADRAZEN Gila
+ALEXURBELS Alex Urbelis
+LAMBDACALC LambdaCalculus
+EFFIURBELS Efrat Urbelis
+REBEL_RICH Rebel
+JASONSCOTT Jason Scott
+JOHNNYFUSN Johnny Fusion
+ZAP_LONDON Zap from London
+THE_GIBSON The Gibson
+MEDUS4_CDC Medus4 - Katelyn
+DILDOG_CDC DilDog - Christien
+_TIM_IN_CT Tim in connecticut
+PHIL_IN_MS Phil from Missouri/Virginia
+EMMA__BEST Emma Best
+_XAN_NORTH Xan North-Best
+KIRBY_CAND Kirby from Canada
+BIG_AUD_DY Big Audio Dynamite
+______WBAI WBAI announcements/intros/outros/etc.
+_VOLT4IRE_ Volt4ire
+PATRYAN_TT Patrick Ryan (TikTok)
+IZAACFALKN Izaac Falken
+SPACEROGUE Space Rogue
+TOMMEE_PKL tommEE pickles
+__BOBSON__ Bobson from Bulgaria
+__BOBCAT__ Bobcat (caller)
+HOW_WB2HWW Howard from Queens WB2HWW 
+____LAZLOW Lazlow Jones
+_BERNIE_S_ Bernie S. (Ed Cummings)
+JOSEPHMENN Joseph Menn
+JOHNMARKOF John Markoff
+KATIEHAFNR Katie Hefner
+ROP_GONGJP Rop Gonggrijp
+_BOB_FASS_ Bob Fass
+PHIBROPTIK Phiber Optik
+_REDHACKT_ RedHackt
+_PORKCHOP_ Porkchop
+_LURAICHU_ luRaichu
+ELEANOR_FR Eleanor Elizabeth Foreman
+GOOGLEBARD Google Bard AI responses (even if it's not Bard)
+__DELCHI__ Delchi
+SIDEPOCKET Sidepocket (Jordan White?, hacker)
+_MICAH_LEE Micah Lee (author,eff)
+_KEN_GALE_ Ken Gale 
+ANDRWPHLPS Andrew Phillips (wbai)
+SHAPESHFTR ShapeShifter (terrance)
+GREG_NEWBY Greg Newby / Greg from Ontario
+DARYLMCPHR Daryl McPherson? (oth caller)
+CORYDOCTOR Cory Doctorow
+CHRISKERBS Chris Kerbs
+WELTONCHNG Welton Chang
+MITCHALTMN Mitch Altman 
+COOPER_QTN Cooper Quintin (eff)
+DAVID_GRNE David Greene (eff)
+__ARSENY__ Arseny
+LORAXBHORN Lorax B. Horne
+KEVINMITNK Kevin Mitnick
+PAM____JIM Pam and/or Jim (Jeporady Jim)
+_KUSANAGI_ Kusanagi (Liz Gorski?)
+CYBRJUNKIE Cyberjunkie
+_OWLERINE_ Owlerine (caller)
+__RACHEL__ Alex's sister in florida
+_NOTKEVIN_ Notkevin
+ELVISCOSTL Elvis Costello
+SCREAMINGT Screaming Target
+PAULEDWARD Paul Edwards (Travel Confidential Newsletter)
+LARRYBERMN Larry Berman
+SCOTTCHASN Scott Chasin
+CHRISGOGNS Chris Goggans
+RAPHLSATTR Raphael Satter
+WILL_BYRNE Will Byrne
+JOHNNYXMAS Johnny Xmas
+__BEACHES_ Beaches
+__NIKGOD__ Nikgod
+_HANK_KEE_ Hank Kee (pc show)
+_NITE_OWL_ Nite Owl
+______NEO_ Neo
+LORENZO-FB Lorenzo Franceschi-Bicchierai 
+NANCYWYDEN Nancy Wyden (strand)
+BILLPOLACK Bill Pollack (nostarch)
+JULIANASSG Julian Assange
+EVANKBLNTZ Evan Koblentz (vcf)
+DAVE_MAASS Dave Maass (eff)
+TOM__BRONX Tom from the Bronx (caller)
+SHERRYHUSS Sherry Huss (maker)
+STORMBRNGR Stormbringer (hacker)
+BRUCEKSNCK Bruce Kushnick (irrleguators)
+FABIOPIETR Fabio Pietrosanti
+VIRGILGRIF Virgil Griffith
+LEXPENDRGN Lex Pendragon
+
+cat 2026-08-12.htm |sed -e 's/SPEAKER_01/ROBVINCENT/g' > out
+cat 2026-08-05.htm |sed -e 's/SPEAKER_10/CALLER__01/g' > out
+cat 2026-08-19.htm |sed -e 's/SPEAKER_04/TELCO___01/g' > out
+
+
+COMMON SYNTAX
+-------------
+Turn BAI into WBAI to avoid confusion
+Sometimes people will say "Oh" (O) to represent "Zero" (0)
+Off The Hook | italics in html
+Off The Hook Overtime | italics in html
+BBS Names | italics in html
+Link to transcripts instead of mp3 |  OTH - Date
+<a href="transcripts/2011-02-09.htm"><i>Off The Hook</i> - February 9, 2011</a>
+Turn '60s, '70s, '80s, '90s, etc. into 1960s/1970s/1980 for future generations
+sys admin = sys-admin
+sys op = sys-op
+flat rate = flat-rate (telco service)
+Skype land = Skype-land
+signal land = Signal-land
+third party = third-party
+open source = open-source
+pay phone = payphone
+op amp = op-amp
+back door = backdoor
+star 6-9/Star 69/67/57 = *69, *67, *57, etc.
+lockpicking/lockpicks/etc. = make all one word to keep consistant
+base64 = Base64
+mesh-net/MeshNet/Mesh Net/etc. = meshnet but "mesh network.." make 2 words | Meshtastic and specific mesh networks capitalzied
+right wing/left wing = right-wing/left-wing (politics)
+black hat/white hat = keep two words
+zero day = zero-day
+chat bot = chatbot
+bot net = botnet/botnets (one word) but bot networks two words
+
+
+for i in `ls *.htm`; do cat $i |sed -e 's/Negative Land/Negativland/g' > $i.out; mv $i.out $i; done
+for i in `ls *.htm`; do cat $i |sed -e "s/ 9X's/ NYNEX's/g" > $i.out; mv -f $i.out $i; done
+for i in `ls *.htm`; do cat $i | sed -e 's/ oth@2600\.com,/ <a href="mailto:oth@2600\.com">oth@2600\.com<\/a>,/g' > $i.out; mv -f $i.out $i; done
+for i in `ls *.htm`; do cat $i | sed -e 's/ 2600\.com / <a href="https:\/\/2600\.com">2600\.com<\/a> /g' > $i.out; mv -f $i.out $i; done
+
+
+SENTENCE NEW LINE FIX
+WhisperAI will sometimes add a new line after a period, even if it's still on the same sentence
+---------------------
+Rob T. [Firefly]
+D.C.
+L.A.
+U.N.
+L.A.
+U.S.
+U.S.C.
+Ph.D.
+U.K.
+P.O.
+P.S.
+St.
+Mr.
+Mrs. 
+a.m.
+p.m.
+President George W. [Bush]
+Bernie S.
+v.
+vs.
+i.e.
+a.k.a.
+Co.
+A.I.
+
+
+
+WORDS/PHRASES TO DOUBLE-CHECK                                   
+-----------------------------
+hack tick/hacktick = Hacktic
+freak = phreak
+FRAC/Frack/frack = Phrack
+hope/Hope/Hoop = HOPE
+Fiber Optic/FiberOptic/Fyber/Fiverr = Phiber Optik
+9x/Ninex = NYNEX
+2,600/$2,600 = 2600
+BugTrack = Bugtrac
+oth at 2600.com = oth@2600.com
+Schoolkill/School Kill = Schuylkill
+Jason = JSON
+Grock = Grok
+DEVCON/Defcon/Defcom = DEFCON
+Shares = Shor's algor...
+internet = Internet
+ethernet = Ethernet
+zip code = ZIP Code
+wifi = Wi-Fi
+US = U.S.
+tick tock/Tik Tok = TikTok
+Deep Seek/Deepseq = DeepSeek
+chat gpt/chat gbt = ChatGPT
+third party = third-party
+open source = open-source
+Gitlamp = GET LAMP
+off the hook/off-the-hook = Off The Hook (radio show)
+WBII/BAI/VAI/WVAI/WBII/WDAI = WBAI
+Gita/Gail/Gaila/Gayla/Kila/Kayla/Gilly/Hila/Agila/Gilo/Gillis/Aguila/Ghila/Eila/Gilab/Skila/Keela/Sheila/Haley/Skeela/Gilaw/Anguilla/Kilo = Gila
+lol = LOL
+dcc = DCC
+Wikileaks/wikileaks = WikiLeaks
+Kyiv = Kiev
+github = GitHub
+fav icons = favicons
+7 day = 7-day
+overdevelopment = over-development
+touchtone/touch tone/touchstone = Touch-Tone
+tap magazine = TAP magazine
+7 bit/8 bit = 7-bit/8-bit
+ask key = ASCII
+Arbrox/Rbox = RBOCs
+R.O.P/Ropp/Rob/Rope = Rop (when refering to Rop Gonggrijp)
+Twix = TWX
+Okie = Oki
+ATT = AT&amp;T
+radio shack = RadioShack
+will tell/willtell = wiltel
+Emanuel/Manuel = Emmanuel
+Emmanuel Belskeen/Bilstein/Gullstein = Emmanuel Goldstein
+cyber angels = Cyberangels
+i'll = I'll
+usenet = USENET
+loft = L0pht
+metrocard = MetroCard
+send mail = Sendmail
+hotmail/hot mail = Hotmail
+Bind/bind = BIND
+unix = UNIX
+Etsy password = /etc/passwd
+Landman = LANMAN
+tildy = tilde
+DevNit = /dev/nit
+Redbox = Red Box
+Offlook = Offhook
+Calibur = Calibre
+wireshark = Wireshark
+ECSS/DECSS = DeCSS
+Nutella = Gnutella
+Negative Land = Negativland
+Freedom Down Time = Freedom Downtime
+Patriot Act = PATRIOT Act
+Pearl = Perl
+Whois = WHOIS
+caller id/caller ID = Caller ID
+Telest = Telus
+Indy Media/Indie Media = Indymedia
+hotmail = Hotmail
+Penit/Pennant = Penet  (anon.penet.fi)
+Redhacked/Red Hacked/Red Act = RedHackt (hacker)
+Red Bird/red bird = Redbird (hacker)
+loosen = Lucent
+big brother = Big Brother (as 1984 ref.)
+Sko = SCO
+Aug/Augs = Ogg
+Open Auto = OpenOtto
+wisdl = WSDL
+Jell-O = Jello (Biafra)
+Negative Land = Negativland
+9LM = 9-11-2001
+doxis = DOCSIS
+TV Be Gone = TV-B-Gone
+Hack5 = Hak5
+linux = Linux
+Graphene OS = GrapheneOS
+great of Thunberg = Greta Thunberg
+Weeki = Wiki
+HackerRuff = HackRF
+pen test = pen-test
+mileware = malware
+Lego = LEGO
+Birney Man = Burning Man
+open source = open-source
+third party = third-party
+Die Bold = Diebold
+sodder = solder
+ToneLoke = ToneLoc
+Edicab = Ettercap
+Scoppy/SCAPI= Scapy
+Asterix =  Asterisk
+DCSS = DeCSS
+RIA = RIAA
+TOR = Tor
+dev mem = /dev/mem
+Kensek = CANSEC (conf.)
+Endis = NDIS
+Laszlo / Lazlow
+Medico = Medeco (lock)
+FreeKing = Phreaking
+freaknick = phreaknic
+Telefreak = Telephreak
+CABI = cabbie (taxi)
+CoCuts/Kokots/Colcats/co-cuts/co-cats = COCOTs
+indie media = Indymedia (org)
+Voight = VoIP
+Nauticon/Not a con = Notacon (conf.)
+exith = EXIF
+Url/url = URL
+[num] year old = [num]-year-old
+x509/x25/x-25/x75/V42 = X.509/X.25/X.75
+openpgb = OpenPGP
+club mate = Club-Mate
+Time Net = Tymenet
+Yipple/Tap = YIPL/TAP
+double click = DoubleClick (ad site)
+goatsy/goatsea = goatse (is goatse capitalized?)
+GNUSI = GNU C
+Sox = SOCKS (proxy)
+Ancy = ANSI
+Usenix/Useniks = USENIX
+PWIC/Pewic = Pwic
+Decknet = DECnet
+TCB = TCP
+Black Cat = Black Hat
+Quickset = Kwikset
+XB = Zigbee
+Reindahl = Rijndael (crypto)
+Radio Shack = RadioShack
+Unix = UNIX
+Shaw = SHA (hash)
+KeyCat = KiCAD
+Jetta/GITA/JITA/JIDA = gEDA
+Copa = COPA
+MPA = MPAA
+RIA = RIAA
+Cryptom/Cryptone = Cryptome (cryptome.org)
+step by step = step-by-step (switch)
+top level domain = top-level domain
+Captain Crunch = Cap'n Crunch (cereal)
+Seed Studio = Seeed Studio
+nin cat = Nyan cat
+open escad = OpenSCAD
+Sopa = SOPA
+pastebin = Pastebin
+Beeve = Beave (Da Beave)
+Asterix = Asterisk
+telefreak = Telephreak
+post-it/post it = Post-it (note)
+Phytonet = FidoNet
+Elkomsoft = ElcomSoft
+Access for All = XS4ALL (holland)
+Dallnet = DALnet
+Mythbusters = MythBusters
+Kevin Polson/Paulson = Kevin Poulsen
+Metnick/Mittnick/Midnick = Mitnick
+phone-freakers = phone phreakers
+Laszlo = Lazlow
+Almond Stroger = Almon Strowger
+caller ID = Caller ID
+mixmaster/Mixmaster = MixMaster
+NIM wars = Nymwars
+NIM = Nym
+Hacktic = Hack-Tic
+KS Communication Congress = Chaos...
+MindVox = Mindvox
+The Well = The WELL
+high speed = high-speed (check proper)
+Dad Kennedys = Dead Kennedys
+Susa = Suse (Linux)
+Oday/O'day = 0-day (zero day)
+TCP IP/TCPIP = TCP/IP
+Burrows = Burroughs (computer)
+Waz = Woz
+ASR 33 = ASR-33 (TTY)
+X-key score/ex-keyscore = XKEYSCORE
+prism = PRISM (NSA)
+segway/segways = Segway (scooter)
+Emanuel Goldstein = Emmanuel Goldstein
+NCS gets = 710-NCS-GETS (phone #)
+Maker Fare = Maker Faire
+hacker spaces = hackerspaces
+Hack DC = HacDC
+Ram/ram = RAM
+open/free/net bsd = Open/Free/NetBSD
+HP Gary/H.P Gary = HBGary
+Chinology = Chanology (Project Chanology)
+Biela = Biella
+text files.com = textfiles.com
+javascript = JavaScript
+blue box = Blue Box (phreak device)
+red box = Red Box (phreak device)
+black box = Black Box (phreak device)
+Joy Bubbles = Joybubbles
+cough = conf (phone conference)
+hotel pen = Hotel Penn (Pennslyvania)
+Yahoo = Yahoo!
+Bill SF = BillSF
+VoicePBS = voice BBS
+Andy Muller-Magoon = Andy Mueller-Maguhn
+Wynne Schwartow =  Winn Schwartau
+glass nost/glass most = glasnost
+Roland Schwarz = Rohde & Schwarz 
+tempest = TEMPEST (rf program)
+DTMF Dakota = DTMF decoder
+DTMS = DTMF
+City Core/City Corp/CitiCore/City Cort = CitiCorp  (2600 meeting building)
+city group = Citigroup
+RISC's digest = RISKS Digest
+Rob P. Firefly/Rapti Firefly = Rob T. Firefly
+Hootie rebel = Houthi rebels
+Channel 2600 = Channel2600 (youtube channel)
+overtime = Overtime (ref to YouTube OTH overtime)
+Markov = Markoff (John)
+John Lipman = Jon Littman (mitnick author)
+Horktrop/Porkshop/PorkChop/Pork Chop = Porkchop
+real audio = RealAudio
+Seraph = Seraf
+PogSag = POCSAG
+Weiss = Wyse (terminals)
+Off the Cook = Off The Hook
+Locktel = Loctel (inmate phone)
+Jelleby Offer = Jello Biafra
+Lady Atta = Lady Ada
+PVB guns = TV-B-Gone
+Dot Rhett = Dot.Ret
+Bill from Arnock = Bill from RNOC
+Macedon/Mastodone = Mastodon
+Blue Sky = Bluesky
+expert witness = Expert Witness (radio show)
+Pac Bell/pack bell/Pac-Bell = PacBell
+Major Domo = Majordomo (software)
+Aesthetics = aestetix (hacker)
+Caracow = Kiriakou  (john)
+lava bit/LavaBit = Lavabit
+shapeshifter = ShapeShifter
+TELUS = Telus
+PPX = PBX
+Condem, New Jersey = Camden
+Datapack = DATAPAC (network)
+DSM = GSM
+Sonet = SONET (network)
+cyberpunk = Cyberpunk (book)
+Not/not Kevin = Notkevin
+Echelon = ECHELON (nsa)
+freak heaven = Free Kevin
+A&I/Annie/ A and I = ANI
+war games/War Games = WarGames (movie)
+Katie Hefner/Heffner = Hafner
+John Markov = John Markoff
+Nauticon/Not a con/not a con = Notacon
+28-8/14-4/33-6, etc = 28.8/14.4 (modem speeds)
+nist = NIST (organziaton)
+Pika shoes = Pikachu
+Verychip = Verichip
+scotch tape = Scotch tape
+ThinThread = THINTHREAD (nsa)
+hotel pen = Hotel Penn (Pennsylvania)
+Tool = TOOOL (organization)
+LinkSys = Linksys
+Link NYC = LinkNYC
+Netgear = NETGEAR
+bicycle mark = BicycleMark
+BitTurrent = BitTorrent
+Rick rolling = Rickrolling
+sox/SOX = SoX (audio program)
+SOX/socks = SOCKS (proxy)
+vox/Vox = VOX (voice activated)
+Kalia = CALEA
+Jabra = Jabber
+Cerovert = CeroWRT
+MC catcher = IMSI catcher
+stingray = Stingray or STINGRAY (cell device)
+Colonel = kernel (OS)
+Chishire = Cheshire
+VOIP = VoIP
+Adblock = AdBlock
+valium = Valium
+Ghostory = Ghostery
+Austell = OSTel
+gnat/Nats = NAT(s) 
+mappy = MAPI (Windows)
+frontline = Frontline (TV show)
+I.O. = I/O (input/output)
+strat for/Stratford = Startfor
+bernys2600.com = bernies@2600.com
+Culp'sville, Pennsylvania = Kulpsville, Pennsylvania
+Bernie F./Yess = Bernie S.
+Beltlanix/Bill Atlantic = Bell Atlantic
+Cybertraque = French version of Takedown (Cybertrack)
+Herbellis/Arbelis = Urbelis
+11th Hope = Eleventh HOPE
+ripe/Ripe = RIPE (net)
+ABSL = ADSL
+Unet/UUNed = UUNET
+datue = DATU
+NetBios = NetBIOS
+netbui = NetBEUI
+ISPN/ISDM = ISDN
+Donifer = Dunifer (Steven)
+Centell = Centel (sprinter merger)
+Sprint PCS = SprintPCS
+Hactory = Hacktory
+John Rensvich =  John Vranesevich (JP)
+corel draw = CorelDRAW
+Belcor = Bellcore
+interlata/intralata/Intraladder = intra-LATA
+feature group a/b/c = Feature Group A/B/C
+ladder = LATA
+Sutomo Shimomura
+Louis DePain
+Loom Panics = Loompanics (book)
+Belle Atlantic = Bell Atlantic
+Sonos = SunOS
+SISOP = sys-op
+Esky = S/KEY
+AutoJack = Autojack
+Usenet = USENET
+first amendment = First Amendment
+Schurtoff = Chertoff
+telnet = Telnet
+Rlogin = rlogin
+Ingressia = Engressia
+Easypass/easy pass = E-ZPass
+caller ID = Caller ID
+tollboots = tollbooths
+At Stake/at stake = AtStake (sec compnay)
+Red Bull Aclova =  Red Balaclava
+Dot Rat/Dot Ret =  dot.ret
+HAAR = HAR
+omnipoint/OmniPoint = Omnipoint
+Jack Valente = Jack Valenti
+Juntz/Junts = Juintz
+Monochrome = monochrom
+TourCon = ToorCon
+Louis Free = Louis Freeh (FBI)
+Anti-sniff = AntiSniff (tool)
+Panics = Panix (host)
+echo = Echo (host)
+Arsene = Arseny
+Applebombs = Appelbaum
+Ameritek = Ameritech
+Matt Blaise = Matt Blaze
+Misha Cocker = Michio Kaku
+Debold = Diebold
+Divix = DivX
+Johansson = Jon Johansen (DVD)
+direct TV = DirecTV
+Hey, TNT = AT&T (lol)
+new bus = NuBus
+bside = B-Sides (conf)
+Grock = Grok
+Rapti = Rob T.
+channel 2600 = Channel2600 (youtube)
+Louis DePain = Lewis De Payne
+Shimomura
+TCPIP = TCP/IP
+the 11th Hope = The Eleventh HOPE
+Circs/serks = Searx
+Carl = Kyle (oth)
+Alice = Alex (oth)
+Comac = Commack
+open VPN = OpenVPN
+shadow sock = Shadowsock
+omni/omni card = OMNY/OMNY Card (subway)
+Zach/Zapp/Zeph = Zap (london 2600)
+3d = 3D
+maker fare = Maker Faire
+air tags = AirTags (apple)
+Torrance/Torrence = torrents
+U S = U.S.
+Robin Gilae = Rob and Gila
+War Games/war games = WarGames (movie)
+sneakers = Sneakers (movie)
+flock = Flock (cameras)
+Isaac = Izaac (2600/oth cohost)
+Cash Patel = Kash Patel
+Mondani/Mom Donnie/Mom Downey/Mondani = Mamdani (nyc) | Zoran = Zohran
+bit torrent/Bit torrent = BitTorrent
+Oshpark = OSH Park
+HackRef/HACARF = HackRF
+pcap = PCAP
+jar = JAR (java)
+Voltaire/Walter/Vulture = Volt4ire
+Popsin = Bobson
+ring camera = Ring camera
+ad nauseam = AdNauseam (browser exts)
+Emax = Emacs
+T-Profit = TProphet
+MD-5 = MD5
+knock/Knock = NOC
+Corey = Cory (Doctorow)
+Blackberry/blackberry = BlackBerry (phone)
+Tink = Tinc (vpn)
+Bob Fast = Bob Fass (host)
+Altus = Altice (Optimum - ISP)
+the Wiz = The Wiz (store)
+Rome = ROHM (phone/pbx)
+Kohler = caller
+hot mail/hotmail = Hotmail
+Clawed = Claude (ai)
+chapters = Chapters (book store, canada)
+Madison square garden = Madison Square Garden (place)
+404 media = 404 Media
+touchdown = Touch-Tone
+asterisk = Asterisk
+nine 11 = 9-11
+Aesthetics = aestetix (writer)
+Voight = VoIP
+Jolie = Joly (internet soc.)
+capture = CAPTCHA
+open AI = OpenAI
+Metta = Meta
+Clark's World = Clarkesworld (scifi)
+telegram = Telegram (site)
+democracy now = Democracy Now! (program)
+fediverse = Fediverse
+Delta/Delchai = Delchi
+Mac address = MAC address
+flushing = Flushing (queens)
+give send go/give, send, go = GiveSendGo
+ProtonMail = Proton Mail
+maple leaf = Maple Leaf (Amtrak)
+no starch press = No Starch Press
+Rebels/Ripple = Rebel
+WillTel = WilTel
+simplex = Simplex (locks)
+Ralph Pointer =  Ralph Poynter (What's Happening wbai host)
+black block = black bloc (rioters)
+ThoughtCon = THOTCON
+Richard Wolfe = Richard Wolff (jew prof)
+Whopper = WOPR (wargames)
+Watts = WATS (numbers)
+cable and wireless = Cable & Wireless
+parlor = Parler (site)
+brain damage = Brain Damage (show)
+zoom = Zoom (conf)
+Colin/Carl = caller / call-in
+the clash/the Clash = The Clash
+chemical bank = Chemical Bank
+cyber truck = Cybertruck
+slap suit = SLAPP suit
+geo cities = GeoCities
+ways = Waze
+Lexicon = LexIcon (2600,hope)
+Gary Noll/Noe/Nob/Knoll = Gary Null (wbai)
+business insider = Business Insider
+FIO = Fios
+pirate party = Pirate Party (political)
+corona virus = coronavirus
+mark monitor/Mark Monitor = Markmonitor
+Alpine domains = Alpine Domains
+city bridge = CityBridge (company/linknyc)
+city bike = Citi Bike (nyc)
+fun drive = fund drive
+route = root (check usage)
+FIOS = Fios
