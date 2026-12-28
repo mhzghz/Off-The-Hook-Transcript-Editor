@@ -4646,7 +4646,8 @@ class SpeakerEditor:
             art_y = 6
             panel_y = min(height - len(terminal) - 5, art_y + len(hacker) + 1)
 
-        colors = (10, 10, 11, 11, 3, 3, 12, 12, 12, 12, 11, 11, 10, 10, 3, 3, 12, 12)
+        #colors = (10, 10, 11, 11, 3, 3, 12, 12, 12, 12, 11, 11, 10, 10, 3, 3, 12, 12)
+        colors = (10, 10, 10, 10, 11, 11, 11, 11, 11, 10, 10, 10, 10, 10, 10, 10, 10, 10)
         for i, line in enumerate(hacker):
             # Blue/cyan/green bands complement the original shaded artwork.
             color = colors[min(len(colors) - 1, i * len(colors) // max(1, len(hacker)))]
